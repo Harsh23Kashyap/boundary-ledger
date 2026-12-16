@@ -1,0 +1,9 @@
+# Findings in the registered finite fragment
+
+All104,976four-descriptor chains were enumerated.94,336have at least one inconsistent adjacent boundary; the primary composition denominator is10,640. Of those,5,472have a nonempty exact endpoint relation after all three checks.
+
+Original gradual-row evidence has240structural association disagreements. Its left-associated result admits spurious endpoint pairs in952chains; its right-associated result does so in712. Neither misses exact endpoint pairs. BRR has0association disagreements and0spurious/missed endpoint-pair cases for either grouping. All2,401registered single-label mapping quadruples agree with their relation control. Every saved case, count, endpoint witness and complete valid path was independently checked without importing model/collector functions. A full repeat is byte-identical.
+
+These checks reproduce the paper's known distinction. BRR and the exact conventional relation control tie on correctness; no new algorithm, novel associativity result or empirical generalization is claimed. Chains are a complete census of the authored bounded grid, not independently sampled programs. There is no trained model, production JSON sanitizer or TypeScript implementation. The sentinel z witnesses an additional field; it is not a proof over arbitrary labels, nested types, functions or infinite computations. No runtime-speed or actual stack/heap advantage was measured. The paper's mechanized proofs were read by reference, not rerun.
+
+The contribution of this companion project is an inspectable boundary-chain diagnostic with exact endpoint/path provenance and exportable reviews. All cases are retained, including adjacent-static failures and no-path results. A static type boundary is a modelling example here, not an assertion that ordinary record projection sanitizes an external API response.

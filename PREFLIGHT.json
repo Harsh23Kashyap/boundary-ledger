@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "scope": "Only published width-hiding/nonassociativity and optional/absence fixtures; no census outcomes",
+  "outer_initial_normalization_retained": true
+}

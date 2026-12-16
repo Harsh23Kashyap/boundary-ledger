@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "labels": ["x", "y"],
+  "sentinel_label": "z",
+  "field_states": ["absent", "Int", "Bool"],
+  "descriptor_tail_order": ["closed", "open"],
+  "chain_length": 4,
+  "descriptor_count": 18,
+  "total_chains": 104976,
+  "static_universe_size": 27,
+  "mapping_states": ["absent", "required_Int", "required_Bool", "required_unknown", "optional_Int", "optional_Bool", "optional_unknown"],
+  "single_label_mapping_quadruples": 2401,
+  "source_version": "arXiv2010.14094v2",
+  "exact_equality_only": true,
+  "novel_theorem_claim": false,
+  "full_interpreter_reproduction": false
+}

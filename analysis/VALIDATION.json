@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "all_cases_checked": 104976,
+  "mapping_quadruples_checked": 2401,
+  "independent_exact_relation_and_witness_audit": true,
+  "no_model_import": true
+}

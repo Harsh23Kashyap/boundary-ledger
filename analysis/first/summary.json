@@ -1,0 +1,19 @@
+{
+  "all_chains": 104976,
+  "adjacent_inconsistent": 94336,
+  "primary_chains": 10640,
+  "old_association_disagreements": 240,
+  "brr_association_disagreements": 0,
+  "old_left_spurious_cases": 952,
+  "old_right_spurious_cases": 712,
+  "old_left_missed_cases": 0,
+  "old_right_missed_cases": 0,
+  "brr_left_spurious_cases": 0,
+  "brr_right_spurious_cases": 0,
+  "brr_left_missed_cases": 0,
+  "brr_right_missed_cases": 0,
+  "exact_valid_cases": 5472,
+  "mapping_checks": 2401,
+  "mapping_mismatches": 0,
+  "scope": "Registered finite flat-record semantic census, not a full calculus proof or runtime benchmark."
+}

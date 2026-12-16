@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "files": {
+    "cases.jsonl": "56e9517c45a3ddf3dea89ffa402d48db073b09991806bf63ec03559578524279",
+    "catalog.json": "3b51d99020d1e6402e7fd24b65300e0c4061d1ddc20523db4f403ab67882d736",
+    "mapping-checks.json": "53dc5ce07f704e5dab97cb25c9c55b74e58ad63e666e879de6efddb00ed9cf66",
+    "summary.json": "32f525976316271e4e096930038821be420f595ab946ab58bc9290f250995c4c"
+  }
+}

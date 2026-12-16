@@ -1,0 +1,10 @@
+{
+  "byte_identical": true,
+  "files": [
+    "cases.jsonl",
+    "catalog.json",
+    "mapping-checks.json",
+    "summary.json",
+    "TERMINAL.json"
+  ]
+}

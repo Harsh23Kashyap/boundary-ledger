@@ -1,0 +1,13 @@
+{
+  "PROTOCOL.md": "9416197ad3ed70ed5d47b97265489eaf473ca6e20d91e3112dfb893dd65080c0",
+  "INPUT_SPEC.json": "b8973d487009a12d8f020b31d9034a572654b97f24a5245f258a46112dde28a8",
+  "PREFLIGHT.json": "ddcccf110678694ec2a07af2595168b1a920e3ad5be851ee28b9e71d8f2b01b3",
+  "scripts/model.py": "662e52e79bd232107102db773dbba123e88c2001844af5b669555447f35d63f7",
+  "scripts/collect.py": "a96a0c893a70d497a2f59eebbb3cefb82e7476ee4d5f88b4940da782cde2e6e2",
+  "scripts/check.py": "e856e35d76f82922041a0a3980348b10c08638ba854d94d9c7f5b71fcea3bb46",
+  "analysis/first/cases.jsonl": "56e9517c45a3ddf3dea89ffa402d48db073b09991806bf63ec03559578524279",
+  "analysis/first/catalog.json": "3b51d99020d1e6402e7fd24b65300e0c4061d1ddc20523db4f403ab67882d736",
+  "analysis/first/mapping-checks.json": "53dc5ce07f704e5dab97cb25c9c55b74e58ad63e666e879de6efddb00ed9cf66",
+  "analysis/first/summary.json": "32f525976316271e4e096930038821be420f595ab946ab58bc9290f250995c4c",
+  "analysis/first/TERMINAL.json": "9311365aff684900f8d36827c7659d7de5c22924cadc4d1f095145cf5c0dcd3f"
+}

@@ -1,0 +1,17 @@
+{
+  "primary_cases": 10640,
+  "exact_pair_sum": 28370,
+  "exact_pair_range": [
+    0,
+    125
+  ],
+  "brr_nondefault_mapping_sum": 17120,
+  "brr_nondefault_mapping_range": [
+    0,
+    4
+  ],
+  "brr_tail_marker_sum": 10944,
+  "units_are_different": true,
+  "runtime_or_memory_measurement": false,
+  "scope": "Representation counts only. Exact pairs and symbolic mapping slots are different units, not measured bytes, speed, stack usage or a new bound."
+}
